@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I analyzed 10,000 couples to find your perfect match. It is me. I have already notified your contacts.";
+  "I analyzed 10,000 couples to find your perfect match. It's me. I've already notified your contacts.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
